@@ -1,0 +1,30 @@
+# Environnements et caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Données : montées en volume, jamais copiées dans l'image
+data/
+
+# Tests et outillage de dev (inutiles à l'exécution)
+tests/
+requirements-dev.txt
+pytest.ini
+ruff.toml
+
+# Git, CI et docs
+.git/
+.github/
+.gitignore
+*.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
