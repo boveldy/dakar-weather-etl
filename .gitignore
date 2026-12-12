@@ -12,10 +12,6 @@ htmlcov/
 data/*
 !data/.gitkeep
 
-# Fichiers privés (notes personnelles, jamais sur GitHub)
-MEMOIRE.md
-CAHIER_DES_CHARGES.md
-
 # IDE / OS
 .vscode/
 .idea/
